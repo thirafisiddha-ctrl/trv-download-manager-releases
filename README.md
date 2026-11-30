@@ -10,7 +10,7 @@
 </p>
 
 <p align="center">
-  <img src="assets/readme/status-pills.svg" alt="v1.1.1 • Windows x64 • Auto-Update • Chrome / Edge / Brave • Self-Contained" />
+  <img src="assets/readme/status-pills.svg" alt="v1.1.2 • Windows x64 • Auto-Update • Chrome / Edge / Brave • Self-Contained" />
 </p>
 
 <p align="center">
@@ -120,7 +120,7 @@
 
 ## 📦 Installation
 
-1. Download **`TRVDownloadManager-1.1.1-Setup.exe`** from the [**Releases page**](https://github.com/thirafisiddha-ctrl/trv-download-manager-releases/releases/latest).
+1. Download **`TRVDownloadManager-1.1.2-Setup.exe`** from the [**Releases page**](https://github.com/thirafisiddha-ctrl/trv-download-manager-releases/releases/latest).
 2. Run the installer — **no administrator rights required** (per-user install).
 3. On first launch, follow the **First-Time Setup** wizard and click **Install Extension**.
 4. Done! The **Download video** overlay will appear automatically on supported media pages.
